@@ -248,7 +248,7 @@
     <div class="card">
       <div class="effective-date">
         <span><strong>Package Name:</strong> com.webq.mencare</span>
-        <span class="status-badge">Effective Date: September 11, 2026</span>
+        <span class="status-badge">Effective Date: December 30, 2026</span>
       </div>
 
       <p>
@@ -278,6 +278,11 @@
               <td>User authentication, doctor matching, and appointment scheduling</td>
             </tr>
             <tr>
+              <td><strong>Device or other IDs</strong></td>
+              <td>Android ID, a MenCare ID stored in the iOS Keychain, or an app installation ID on other platforms, device name or model, and push notification tokens</td>
+              <td>Account management, fraud prevention, account security and notification delivery</td>
+            </tr>
+            <tr>
               <td><strong>Health & Medical Data</strong></td>
               <td>Consultation complaints, symptoms, digital prescriptions, lab reports</td>
               <td>Enabling certified doctors to provide accurate medical advice & prescriptions</td>
@@ -297,6 +302,8 @@
       </div>
 
       <h2>2. Device Permissions and Usage</h2>
+      <p><strong>One account per device.</strong> MenCare sends your device ID and device name or model to our servers when checking access, including during registration and sign-in. We require the ID to help prevent fake accounts and unauthorized access. Each patient or doctor account can be linked to one device at a time. A linked device cannot be used for a second account.</p>
+      <p>We store the link with your account. Signing out or reinstalling the app does not remove the server record. If you change or lose your phone, request a device reset during sign-in or contact support. An approved transfer replaces the old link. Device links and associated reset records are covered by the deletion process in section 5.</p>
       <p>MenCare requests specific device permissions strictly to deliver core tele-healthcare features:</p>
       <ul>
         <li><strong>Camera (`android.permission.CAMERA`):</strong> Used exclusively during live video consultations with verified doctors, or when capturing photographs of handwritten prescriptions and medical reports.</li>
@@ -322,13 +329,13 @@
         All medical information and communications are transmitted via secure HTTPS/TLS encrypted channels. Telemedicine records, prescriptions, and user profiles are stored in secure cloud databases with strict access control.
       </p>
 
-      <h2>5. User Data Deletion & Account Control</h2>
+      <h2 id="delete-account">5. Delete your MenCare account and data</h2>
       <p>
-        You have complete ownership of your personal information. If at any time you wish to delete your account, remove your consultation history, or purge uploaded medical records, you may do so through:
+        To request deletion of your account and associated data, including device links, or to request removal of specific records, follow these steps.
       </p>
       <ul>
-        <li><strong>In-App:</strong> Navigate to <em>Profile &rarr; Settings &rarr; Delete Account</em>.</li>
-        <li><strong>Direct Email Request:</strong> Send an email to our designated privacy team at <a href="mailto:helviontechproject@gmail.com">helviontechproject@gmail.com</a> with your registered phone number.</li>
+        <li>Email <a href="mailto:helviontechproject@gmail.com">helviontechproject@gmail.com</a> with your registered phone number.</li>
+        <li>Specify whether you want to delete your entire account or only selected records. Do not include passwords or verification codes.</li>
       </ul>
       <p>Upon receiving your request, all associated personal and medical data will be permanently deleted from our primary servers within <strong>30 days</strong>, except data required to be retained by applicable medical regulations or financial tax laws.</p>
 
